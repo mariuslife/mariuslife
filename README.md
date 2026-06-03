@@ -31,4 +31,6 @@ I work on retrieval-augmented LLM systems for clinical and biomedical use cases 
 
 ### Research interests
 
-Beyond day-to-day work, I'm drawn to **knowledge discovery and data bionics** — the kind of unsupervised, structure-finding approaches developed in the *Datenbionik* group at Uni Marburg (AG Ultsch) and taught by Michael Thrun. I'm also interested in bridging classical biostatistics with modern NLP for clinical research, where reproducibility, IRR and explainability matter as much as model quality.
+I'm drawn to **knowledge discovery and learning from natural systems** — looking at how biology, ecology and other complex systems already solve hard problems, and asking what can be transferred intelligently to data and learning approaches rather than imitated superficially. The interesting move is usually the abstraction, not the analogy.
+
+Method-wise I like to work like a detective: read the data first, question what looks obvious, and trust no model output, no metric and no paper without verifying it. Reproducibility, inter-rater reliability and grounded evaluation aren't checkboxes — they're how I tell signal from artefact.
