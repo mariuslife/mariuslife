@@ -32,22 +32,3 @@ I work on retrieval-augmented LLM systems for clinical and biomedical use cases 
 ### Research interests
 
 Beyond day-to-day work, I'm drawn to **knowledge discovery and data bionics** — the kind of unsupervised, structure-finding approaches developed in the *Datenbionik* group at Uni Marburg (AG Ultsch) and taught by Michael Thrun. I'm also interested in bridging classical biostatistics with modern NLP for clinical research, where reproducibility, IRR and explainability matter as much as model quality.
-
-### Stack
-
-<p>
-  <img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&amp;logo=python&amp;logoColor=white">
-  <img alt="R" src="https://img.shields.io/badge/R-276DC3?style=flat-square&amp;logo=r&amp;logoColor=white">
-  <img alt="PyTorch" src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&amp;logo=pytorch&amp;logoColor=white">
-  <img alt="Hugging Face" src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&amp;logo=huggingface&amp;logoColor=black">
-  <img alt="Quarto" src="https://img.shields.io/badge/Quarto-39729E?style=flat-square&amp;logo=quarto&amp;logoColor=white">
-  <img alt="Milvus" src="https://img.shields.io/badge/Milvus-00A1EA?style=flat-square&amp;logo=milvus&amp;logoColor=white">
-  <img alt="Obsidian" src="https://img.shields.io/badge/Obsidian-7C3AED?style=flat-square&amp;logo=obsidian&amp;logoColor=white">
-  <img alt="Zotero" src="https://img.shields.io/badge/Zotero-CC2936?style=flat-square&amp;logo=zotero&amp;logoColor=white">
-</p>
-
----
-
-<p align="center">
-  <img alt="GitHub stats" src="https://github-readme-stats.vercel.app/api?username=mariuslife&amp;show_icons=true&amp;hide_border=true&amp;hide=issues&amp;include_all_commits=true">
-</p>
