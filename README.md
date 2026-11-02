@@ -36,6 +36,6 @@ What pulls me forward is building things medical experts genuinely want to use: 
 
 ### How I think
 
-I'm drawn to people who look at complex systems — natural or technical — and find structure where everyone else still sees noise, then take that idea seriously without dressing it up as a buzzword. I like learning from how nature already solves hard problems and asking what can be carried over intelligently — usually the interesting move is the abstraction, not the analogy.
+I like to look at complex systems — natural or technical — and find structure where everyone else still sees noise, then take that idea seriously without dressing it up as a buzzword like AI would. I like learning from how nature already solves hard problems and asking what can be carried over intelligently. I believe Abstraction and making things accessible is the interesting part of that, it is as elegant as it is lazy, which is why i like it.
 
 In practice that turns into a detective mindset: read the data first, question what looks obvious, and trust no model output, no metric and no paper without checking it. Signal is what survives scrutiny.
