@@ -5,7 +5,7 @@
   <img src="./assets/profile-desktop.svg" alt="Marius Platt. AI, LLMs, and data science in medicine and healthcare. Retrieval, discovery and visualisation." width="1080">
 </picture>
 
-<p align="center"><a href="https://github.com/IDM-UKGM"><img width="32%" src="./assets/link0.svg" alt="IDM-UKGM – Research group"></a> <a href="https://www.linkedin.com/in/marius-platt/"><img width="32%" src="./assets/link1.svg" alt="LinkedIn – Professional profile"></a> <a href="https://orcid.org/0009-0004-9844-4829"><img width="32%" src="./assets/link2.svg" alt="ORCID – Research record"></a> </p>
+<p align="center"><a href="https://github.com/IDM-UKGM"><img width="24%" src="./assets/link0.svg" alt="IDM-UKGM – Research group"></a> <a href="https://www.linkedin.com/in/marius-platt/"><img width="24%" src="./assets/link1.svg" alt="LinkedIn – Professional profile"></a> <a href="https://orcid.org/0009-0004-9844-4829"><img width="24%" src="./assets/link2.svg" alt="ORCID – Research record"></a> <a href="https://www.researchgate.net/profile/Marius-Platt"><img width="24%" src="./assets/link3.svg" alt="ResearchGate – Research profile"></a></p>
 
 <br>
 
