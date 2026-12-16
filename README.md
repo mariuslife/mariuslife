@@ -1,41 +1,16 @@
-<h1 align="center">Marius Platt</h1>
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="./assets/profile-mobile-still.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="./assets/profile-desktop-still.svg">
+  <source media="(max-width: 600px)" srcset="./assets/profile-mobile.svg">
+  <img src="./assets/profile-desktop.svg" alt="Marius Platt. AI and data science for hospital teams. Retrieval, discovery and visualisation." width="1080">
+</picture>
 
-<p align="center">
-  Data Scientist &amp; NLP Engineer — working at the intersection of medicine and large language models.
-</p>
+<a href="https://github.com/IDM-UKGM"><img src="./assets/idm-ukgm.png" width="17" height="17" alt=""> IDM-UKGM</a> &nbsp; · &nbsp; <a href="https://www.linkedin.com/in/marius-platt/">LinkedIn ↗</a> &nbsp; · &nbsp; <a href="https://orcid.org/0009-0004-9844-4829">ORCID ↗</a>
 
-<p align="center">
-  <a href="https://www.ukgm.de/ugm_2/deu/umr/"><img alt="Institute" src="https://img.shields.io/badge/Institut%20f%C3%BCr%20Digitale%20Medizin-UKGM%20Marburg-c8102e?style=flat-square"></a>
-  <a href="https://www.uni-marburg.de"><img alt="University" src="https://img.shields.io/badge/Philipps--Universit%C3%A4t-Marburg-002878?style=flat-square"></a>
-</p>
-
----
-
-### Hi, I'm Marius
-
-I work on retrieval-augmented LLM systems for clinical and biomedical use cases — both at the **Institut für Digitale Medizin (UKGM Marburg)** and on my Master's thesis at **Philipps-Universität Marburg**. My background sits between classical data science and modern NLP and LLM driven systems.
-
-### What I'm building toward
-
-My goal isn't to make medicine more "AI-powered" — it's to make the working day of clinicians and medical researchers a little easier. Before building anything I want to really understand how experts in healthcare work day to day: where the real bottlenecks sit, which steps drain attention, and what a well-designed support system would actually feel like in their hands. Good tools fit around expertise — they don't ask the expert to bend around them.
-
-What pulls me forward is building things medical experts genuinely want to use: focused, workflow-aware, honest about their limits. That also means going away from pure numbers and actually asking for and evaluating how well something fits to a person.
-
-### Focus
-
-- **Medical RAG** — retrieval over clinical guidelines, PubMed or structured medical knowledge
-- **Knowledge Discovery** - diving into data lakes, finding patterns no one else has yet detected
-- **Decision Support Systems** - sometimes the best use of an LLM isn't to answer your questions, but to help you reason over it
+Research Associate at the [Institute for Digital Medicine](https://www.uni-marburg.de/de/fb20/bereiche/methoden-gesundheit/idm/institut/marius-platt), Philipps University Marburg. I build and evaluate AI tools to help hospital teams find evidence and make sense of data.
 
 ### Selected work
 
-- **Master's thesis** — solo work on retrieval-augmented generation over curated medical knowledge bases; pipeline design, evaluation methodology, end-to-end implementation.
-- **OncoGuide** — RAG-based guideline assistance for oncology, developed at the Institut für Digitale Medizin (UKGM). Same problem space as the thesis, applied to clinical decision support; 1-hop and multi-hop retrieval over oncology guidelines.
-- **Buddy-Analyse** — three-stage evaluation of rheumatology chatbots: (1) classical usage analytics, (2) LLM-driven topic modelling of user questions and chatbot feedback, (3) LLM-as-judge evaluation — with inter-rater reliability analysis throughout.
-- **Clinical data analyses** — reproducible analyses for orthopaedic studies on proximal femoral and shoulder fractures: statistics, reporting, paper-ready outputs.
-
-### How I think
-
-I like to look at complex systems — natural or technical — and find structure where everyone else still sees noise, then take that idea seriously without dressing it up as a buzzword like AI would. I like learning from how nature already solves hard problems and asking what can be carried over intelligently. I believe Abstraction and making things accessible is the interesting part of that, it is as elegant as it is lazy, which is why i like it.
-
-In practice that turns into a detective mindset: read the data first, question what looks obvious, and trust no model output, no metric and no paper without checking it. Signal is what survives scrutiny.
+- **Retrieval**: [OncoGuide](https://www.uni-marburg.de/de/fb20/bereiche/methoden-gesundheit/idm/forschung/aktuelle-projekte): oncology guideline search and retrieval evaluation.
+- **Discovery**: **Buddy**: topic modelling and chatbot evaluation in rheumatology. [Paper ↗](https://pubmed.ncbi.nlm.nih.gov/42830368/)
+- **Visualisation**: **Clinical studies**: reproducible orthopaedic analyses and figures for publication.
